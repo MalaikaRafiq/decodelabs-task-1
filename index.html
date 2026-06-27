@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aethera | Balancing Technology & Human Touch</title>
+    
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Aethera is a modern digital solutions workspace bringing warm human touch (Mocha Mousse) with cutting-edge tech stability (Ethereal Blue). Explore our services and start collaborating today.">
+    <meta name="keywords" content="Aethera, modern workspace, technology solutions, collaborative platform, responsive web design">
+    <meta name="author" content="Aethera Solutions">
+    
+    <!-- Google Fonts: Outfit for Headings (geometric, clean) & Inter for Body (highly readable) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Local stylesheet link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Skip link for screen reader accessibility -->
+    <a href="#main-content" class="skip-to-content">Skip to content</a>
+
+    <!-- Header containing branding/logo and navigation menu -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo" aria-label="Aethera Home">
+                <!-- Simple stylized SVG inline logo representing balance: Warm Mocha circle and Technical Blue wing -->
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="12" cy="20" r="8" fill="var(--color-mocha)" />
+                    <path d="M12 4C20.8366 4 28 11.1634 28 20H12V4Z" fill="var(--color-blue)" />
+                </svg>
+                <span class="logo-text">aethera</span>
+            </a>
+
+            <!-- Navigation Bar with accessibility focus -->
+            <nav class="nav" aria-label="Main Navigation">
+                <ul class="nav-list" id="nav-list">
+                    <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#features" class="nav-link">Features</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header CTA and Hamburger menu toggle for mobile -->
+            <div class="header-actions">
+                <a href="#contact" class="btn btn-primary btn-nav-cta">Get Started</a>
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Toggle navigation menu">
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="main-content">
+
+        <!-- Hero Section: Strong Heading, short description, Call-to-action & visual element -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container grid-container">
+                <div class="hero-content">
+                    <span class="hero-badge">Next-Gen Workspace Solutions</span>
+                    <h1 class="hero-title">Where warmth meets advanced digital power</h1>
+                    <p class="hero-description">
+                        Aethera balances human-centric stability with Ethereal Blue technology. A modern workspace constructed for designers, engineers, and digital innovators who crave refined balance.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#features" class="btn btn-primary">Explore Features</a>
+                        <a href="#about" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+                
+                <!-- Attractive visual area using CSS Grid elements and glowing glassmorphism gradients -->
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="visual-card visual-card-bg"></div>
+                    <div class="visual-card visual-card-front">
+                        <div class="visual-header">
+                            <span class="visual-dot dot-red"></span>
+                            <span class="visual-dot dot-yellow"></span>
+                            <span class="visual-dot dot-green"></span>
+                        </div>
+                        <div class="visual-body">
+                            <div class="visual-bar bar-1"></div>
+                            <div class="visual-bar bar-2"></div>
+                            <div class="visual-grid">
+                                <div class="visual-cell cell-active"></div>
+                                <div class="visual-cell"></div>
+                                <div class="visual-cell"></div>
+                                <div class="visual-cell"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="visual-badge-mocha">
+                        <span>Human-Centric</span>
+                    </div>
+                    <div class="visual-badge-blue">
+                        <span>Secure Cloud</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section: Reusable cards with titles, descriptions, and icon placeholders -->
+        <section id="features" class="features-section">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Designed for modern digital workflows</h2>
+                    <p class="section-subtitle">Discover features engineered for efficiency, warmth, and trust.</p>
+                </div>
+                
+                <div class="features-grid grid-container">
+                    <!-- Feature Card 1 -->
+                    <article class="feature-card">
+                        <div class="card-icon card-icon-mocha">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Structured Modularity</h3>
+                        <p class="card-description">Organize tasks and collaborative workflows using responsive grid structures that adapt flawlessly from mobile to desktop layouts.</p>
+                    </article>
+
+                    <!-- Feature Card 2 -->
+                    <article class="feature-card">
+                        <div class="card-icon card-icon-blue">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 16V12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 8H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Ethereal Encryption</h3>
+                        <p class="card-description">State-of-the-art cryptographic security ensuring your intellectual property remains private, secure, and under your command.</p>
+                    </article>
+
+                    <!-- Feature Card 3 -->
+                    <article class="feature-card">
+                        <div class="card-icon card-icon-grey">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Balanced Synergy</h3>
+                        <p class="card-description">Enjoy the warmth of custom communication channels alongside raw, data-driven analytical dashboards built for human teams.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About/Information Section: Clean text layout & beautiful balance story -->
+        <section id="about" class="about-section">
+            <div class="about-container grid-container">
+                <div class="about-visual" aria-hidden="true">
+                    <!-- Clean geometric design displaying the Mocha and Ethereal balancing elements -->
+                    <div class="about-visual-canvas">
+                        <div class="blob blob-mocha"></div>
+                        <div class="blob blob-blue"></div>
+                        <div class="glass-overlay">
+                            <div class="metric-container">
+                                <div class="metric-title">Customer Satisfaction</div>
+                                <div class="metric-value">99.8%</div>
+                                <div class="metric-progress-bar"><div class="metric-progress-fill"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-content">
+                    <span class="about-badge">Our Mission</span>
+                    <h2 class="about-title">Restoring harmony to workspace software</h2>
+                    <p class="about-text">
+                        Too many modern applications are cold, digital, and overwhelming. We built Aethera because we believe workspace software should feel as stable, warm, and inviting as a fresh cup of coffee, while remaining as technologically sound and reliable as a secure digital vault.
+                    </p>
+                    <p class="about-text">
+                        By combining the stabilizing warmth of our <strong>Mocha Mousse</strong> base accents with the digital confidence of <strong>Ethereal Blue</strong>, Aethera is a UI study in productivity, aesthetics, and human-first engineering.
+                    </p>
+                    <div class="about-stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-num">120K+</div>
+                            <div class="stat-lbl">Active Users</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num">15ms</div>
+                            <div class="stat-lbl">Response Time</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section: Simple contact form with custom validation -->
+        <section id="contact" class="contact-section">
+            <div class="section-container contact-inner grid-container">
+                <div class="contact-info">
+                    <h2 class="contact-title">Let's start building together</h2>
+                    <p class="contact-description">
+                        Have questions about integrating Aethera into your daily workflows? Fill out the form and our design-focused technical team will get back to you within 24 hours.
+                    </p>
+                    
+                    <ul class="contact-details">
+                        <li>
+                            <span class="detail-icon">✉</span>
+                            <span class="detail-text">hello@aethera.workspace</span>
+                        </li>
+                        <li>
+                            <span class="detail-icon">📍</span>
+                            <span class="detail-text">Mocha Way, Suite 205, Ethereal City</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Form with modern clean styling and vanilla JS hooks -->
+                <div class="contact-card">
+                    <form id="contact-form" action="#" method="POST" novalidate>
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Robin Harrison" required>
+                            <span class="error-msg" id="name-error" aria-live="polite"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="e.g. robin@aethera.io" required>
+                            <span class="error-msg" id="email-error" aria-live="polite"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Your Message</label>
+                            <textarea id="message" name="message" rows="4" class="form-input" placeholder="How can we help your team?" required></textarea>
+                            <span class="error-msg" id="message-error" aria-live="polite"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block" id="submit-btn">Send Message</button>
+                    </form>
+                    
+                    <!-- Success popup modal embedded in flow -->
+                    <div class="form-success-alert" id="form-success" aria-hidden="true">
+                        <div class="success-icon">✓</div>
+                        <h3 class="success-title">Message Sent!</h3>
+                        <p class="success-desc">Thank you for reaching out. We will get back to you soon.</p>
+                        <button class="btn btn-secondary btn-sm" id="reset-form-btn">Send Another Message</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer containing copyright, links & utilities -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo" aria-label="Aethera Home">
+                    <svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <circle cx="12" cy="20" r="8" fill="var(--color-mocha)" />
+                        <path d="M12 4C20.8366 4 28 11.1634 28 20H12V4Z" fill="var(--color-blue)" />
+                    </svg>
+                    <span class="logo-text">aethera</span>
+                </a>
+                <p class="footer-tagline">Crafting design harmony in technical workspaces since 2025.</p>
+            </div>
+            
+            <div class="footer-nav-groups">
+                <div class="footer-group">
+                    <h4 class="footer-group-title">Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#">Design System</a></li>
+                        <li><a href="#">Security Overview</a></li>
+                    </ul>
+                </div>
+                <div class="footer-group">
+                    <h4 class="footer-group-title">Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press Kit</a></li>
+                    </ul>
+                </div>
+                <div class="footer-group">
+                    <h4 class="footer-group-title">Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Accessibility Statement</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p class="footer-copyright">&copy; 2026 Aethera Solutions Inc. All rights reserved.</p>
+            <p class="footer-attribution">Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+        </div>
+    </footer>
+
+    <!-- Script loading -->
+    <script src="script.js"></script>
+</body>
+</html>
